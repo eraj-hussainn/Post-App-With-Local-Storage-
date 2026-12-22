@@ -1,0 +1,167 @@
+body {
+  background: #f4c7c7;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* phone-like screen */
+.app {
+  max-width: 420px;
+  margin: 20px auto;
+  min-height: 90vh;
+  background: #fdf0f0;
+  border-radius: 28px;
+  padding: 20px 16px 30px;
+  box-shadow: 0 10px 30px rgba(120, 40, 60, 0.2);
+}
+
+.app-title {
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #3b2a2f;
+  margin-bottom: 16px;
+}
+
+/* stories */
+.stories {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 16px;
+}
+
+.story {
+  width: 60px;
+  flex-shrink: 0;
+  text-align: center;
+  cursor: pointer;
+}
+
+.story span {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.7rem;
+  color: #5a4a4f;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.story-ring {
+  width: 58px;
+  height: 58px;
+  padding: 3px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #f9a03f, #e8648b, #8e44ad);
+}
+
+.story-ring.add {
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 2px dashed #e8648b;
+  color: #e8648b;
+  font-size: 1.6rem;
+}
+
+.story-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  background-size: cover;
+  background-position: center;
+}
+
+/* white boxes */
+.box,
+.post {
+  background: #fff;
+  border-radius: 16px;
+  padding: 14px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.pink-btn {
+  background: #e8648b;
+  color: #fff;
+  border: 0;
+}
+
+.pink-btn:hover {
+  background: #d4507a;
+  color: #fff;
+}
+
+.preview-img {
+  width: 100%;
+  max-height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* post card */
+.post-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #e8648b;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.post-img {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.caption {
+  margin: 10px 0 4px;
+  font-weight: 600;
+}
+
+.desc {
+  margin: 0 0 10px;
+  color: #5a4a4f;
+  white-space: pre-wrap;
+}
+
+.post-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  color: #7a6a6f;
+}
+
+.like-btn {
+  border: 0;
+  background: none;
+  color: #7a6a6f;
+  font-size: 0.85rem;
+}
+
+.heart {
+  color: #ccc;
+  font-size: 1.1rem;
+}
+
+.heart.on {
+  color: #e8648b;
+}
