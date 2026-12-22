@@ -53,11 +53,7 @@ function chooseImage(event) {
 
 // ---------- stories (latest posts ki images) ----------
 function showStories() {
-  let html = `
-    <div class="story" onclick="document.getElementById('imgInput').click()">
-      <div class="story-ring add">+</div>
-      <span>You</span>
-    </div>`;
+  let html = "";
 
   let count = 0;
   for (let i = posts.length - 1; i >= 0 && count < 5; i--) {
@@ -78,10 +74,6 @@ function showStories() {
 // ---------- posts dikhana ----------
 function showPosts() {
   let html = "";
-
-  if (posts.length == 0) {
-    html = '<p class="text-center text-muted">No posts yet. Write your first one above.</p>';
-  }
 
   for (let i = posts.length - 1; i >= 0; i--) {
     let p = posts[i];
