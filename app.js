@@ -83,9 +83,6 @@ function showPosts() {
       imgHtml = `<img src="${p.img}" class="post-img" alt="post image">`;
     }
 
-    let heartClass = p.liked ? "heart on" : "heart";
-    let likeText = p.liked ? "You liked" : "Like";
-
     html += `
       <div class="post">
         <div class="post-head">
@@ -97,12 +94,6 @@ function showPosts() {
         ${imgHtml}
         <p class="caption">${safe(p.title)}</p>
         <p class="desc">${safe(p.desc)}</p>
-        <div class="post-foot">
-          <span>${p.date || ""}</span>
-          <button class="like-btn" onclick="likePost(${i})">
-            ${likeText} <span class="${heartClass}">&#9829;</span>
-          </button>
-        </div>
       </div>`;
   }
 
@@ -144,9 +135,7 @@ function addPost() {
     posts.push({
       title: title,
       desc: desc,
-      img: currentImg,
-      liked: false,
-      date: new Date().toLocaleDateString()
+      img: currentImg
     });
   } else {
     // purana post update
@@ -185,13 +174,6 @@ function deletePost(i) {
   saveData();
   clearForm();
   showAll();
-}
-
-// ---------- like ----------
-function likePost(i) {
-  posts[i].liked = !posts[i].liked;
-  saveData();
-  showPosts();
 }
 
 // page khulte hi purani posts dikhao
